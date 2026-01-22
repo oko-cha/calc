@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Calculator with Divs</title>
+  <style>
+    .btn {
+      display: inline-block;
+      padding: 20px;
+      margin: 5px;
+      background-color: #f0f0f0;
+      border: 1px solid #ccc;
+      font-size: 24px;
+      text-align: center;
+      width: 60px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    #result {
+      margin-top: 20px;
+      font-size: 28px;
+      padding: 10px;
+      width: 240px;
+      text-align: right;
+      border: 1px solid #ccc;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Calculator Buttons -->
+  <div class="btn" onclick="press('1')">1</div>
+  <div class="btn" onclick="press('2')">2</div>
+  <div class="btn" onclick="press('3')">3</div>
+  <div class="btn" onclick="press('+')">+</div>
+  <div class="btn" onclick="press('4')">4</div>
+  <div class="btn" onclick="press('5')">5</div>
+  <div class="btn" onclick="press('6')">6</div>
+  <div class="btn" onclick="press('-')">-</div>
+  <div class="btn" onclick="press('7')">7</div>
+  <div class="btn" onclick="press('8')">8</div>
+  <div class="btn" onclick="press('9')">9</div>
+  <div class="btn" onclick="press('*')">*</div>
+  <div class="btn" onclick="press('0')">0</div>
+  <div class="btn" onclick="press('.')">.</div>
+  <div class="btn" onclick="calculate()">=</div>
+  <div class="btn" onclick="press('/')">/</div>
+  <div class="btn" onclick="clearInput()">C</div>
+
+  <!-- Display Result -->
+  <input type="text" id="result" readonly placeholder="0">
+
+  <script>
+    let input = "";
+
+    function press(value) {
+      input += value;
+      document.getElementById("result").value = input;
+    }
+
+    function calculate() {
+      try {
+        const result = eval(input); // Evaluate the input expression
+        document.getElementById("result").value = result;
+        input = result.toString(); // Save result for further operations
+      } catch (e) {
+        document.getElementById("result").value = "Error";
+        input = "";
+      }
+    }
+
+    function clearInput() {
+      input = "";
+      document.getElementById("result").value = "0";
+    }
+  </script>
+
+</body>
+</html>

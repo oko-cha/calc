@@ -1,0 +1,92 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            background-color: aliceblue;
+            height: 700px;
+            aspect-ratio: 1/1;
+            justify-self: center;
+
+        }
+        .container input{
+            margin: 25px;
+            /* color: white; */
+            box-shadow: 0px 2px 3px 2px whitesmoke ;
+            width: 640px ;
+            height: 70px;
+
+
+        }
+        .container-head button{
+            background-color: rgba(225, 183, 183, 0.559);
+            margin: 25px;
+            text-transform: uppercase ;
+            font-size: large;
+            color:black;
+            box-shadow: 0px 2px 3px 2px whitesmoke ;
+            width: 70px ;
+            border-bottom-right-radius: 20%;
+            border-top-left-radius: 20%;
+
+            width: 630px;
+            height: 40px;
+
+        }
+        .list-container ul{
+            list-style: none;
+
+        }
+
+
+    </style>
+</head>
+<body>
+    
+    <div class="container">
+
+        <input type="text" name="" id="input1">
+        
+        <div class="container-head">
+            <button type="submit" onclick="clickk()" id="btn1">Submit</button>
+
+            
+            
+        </div>
+        <div class="list-container">
+            <ul id="firstlist" >
+                <li id="firstli">Donald</li>
+            </ul>
+        </div>
+        
+    </div>
+    
+</body>
+</html>
+    <script>
+        let array = ['Tega' , 'Sam', 'Alex', 'Fred', 'Femi', 'Dave', ]
+        // array.pop()
+        console.log(array)
+        // let nameValue = array.map(value => console.log( value )   )
+        // console.log(nameValue) 
+        // let a = parseFloat(document.getElementById('input1').value)
+       let listsItems = document.getElementById("firstlist")
+       let allValues = array.map(val => `<li>${val}</li>`).join("")
+       console.log(allValues)
+       listsItems.innerHTML = allValues
+
+        function clickk(){
+            let b = document.getElementById('input1').value
+            console.log(b)
+            array.push(b)
+            console.log(array)
+            // console.log(array)
+             
+            const removed = array.slice(1, )
+            console.log(removed)
+            
+        }
+
+    </script>

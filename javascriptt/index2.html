@@ -1,0 +1,145 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1 id="head"> Welcome</h1>
+    <h2 id="headerr"> welcome to here</h2>
+    <h3 id="headd"> Welcome to cruzTech</h3>
+
+    <h3 id="addition"> AdDiTiOn</h3>
+    <hr>
+
+
+    <legend id="legend"></legend>
+    <legend id="legend2"></legend>
+
+    <legend id="legend3"></legend>
+    <hr>
+    <h3 id="subtraction"> SuBtRaCTiOn</h3>
+    <legend id="legend"></legend>
+    <legend id="legend2"></legend>
+
+    <legend id="legend4"></legend>
+
+
+    <h3 id="division"> Division</h3>
+    <hr>
+    <legend id="legend5"> </legend>
+
+
+
+
+    <button type="submit" onclick='alert("alert successfull")'>
+        submit
+    </button>
+
+    <!-- <button type="reset" onclick="Reset()" > Reset</button> -->
+
+    <button type="reset " onclick="Reset()"> selecttt</button>
+    <button id="Donald" onclick="Donald()">Donald</button>
+
+    <h1 id="h1">welcomee</h1>
+    <button id="Welcome" onclick="Welcome()" > yess</button>
+
+    <h1 id="yes1">We are here</h1>
+    <button id="stech" onclick="Solo()" > yess</button>
+
+
+
+
+    <button id="stech1" onclick="Okocha()" > yes</button>
+
+
+    <button id="buld-b2" onclick="Firstimage('/img/img2.jpg')">OFF</button>
+   <button id="buld-b" onclick="Secondimage('/img/img1.jpg')">ON!</button>
+
+    <div class="bulb-container" style="background-color:white; margin-top: 40px; height: 350px; width: 100%;">
+        <img src="/img/img1.jpg" id="image" >
+    
+</div>
+
+
+    
+
+
+
+
+
+
+
+
+</body>
+
+</html>
+<script>
+    let val = document.getElementById("head").innerHTML = "You are Welcome...";
+    console.log(val)
+    let vall = document.getElementById('headerr').style.color = 'blue';
+    console.log(vall)
+    let valu = document.getElementById('headd').style.backgroundColor = 'green'
+    let value = document.getElementById('headd').style.color = 'white'
+    // console.log(valu)
+    let x = 1;
+    let z = 2;
+
+    let x2 = document.getElementById('legend').innerHTML = x
+    let z2 = document.getElementById('legend2').innerHTML = z
+
+    let b = x + z;
+    let p = document.getElementById('legend3').textContent = b
+
+
+
+    let b2 = z - x
+    let p2 = document.getElementById('legend4').innerHTML = b2
+
+
+
+    let b3 = z / x
+    let p3 = document.getElementById('legend5').innerHTML = b3
+
+
+    function Reset() {
+        alert("system reset")
+    }
+
+    function Donald(){
+        console.log('i am a software developer')
+    }
+
+    function Welcome(){
+        let k = document.getElementById('h1').innerHTML = "you are not welcome"
+    }
+
+    function Solo(){
+    let k1 = document.getElementById('yes1').style.color = 'green';
+    console.log(k1)
+
+    }
+
+    function Okocha(){
+    let k1 = document.getElementById('yes1').style.color = 'red';
+    console.log(k1);
+    alert('yes it worked')
+
+    }
+
+    // let m = document.getElementById('submit').onclick = alert('submission succesfull')
+
+
+    function Firstimage(image){
+        console.log("first image")
+        document.getElementById("image").src = image
+
+    }
+    function Secondimage(image){
+        console.log("second image")
+        document.getElementById("image").src = image
+    }
+
+</script>

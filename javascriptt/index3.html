@@ -1,0 +1,153 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        button{
+            border-radius: 10px;
+            height: 30px;
+            width: 70px;
+            text-transform: uppercase;
+            background-color: rgb(26, 26, 49);
+            color:whitesmoke;
+            border:1px solid white;
+        }
+        .div1 input{
+            background-color: whitesmoke;
+            width: 80px;
+            height: 40px;
+            border-radius: 12px;
+            border: none;
+        }
+        .div1{
+            height: 100vh;
+            width: 100%;
+            background-color: rgba(94, 89, 82, 0.593);
+            justify-content: center;
+            align-items: center;
+            align-content: center;
+            /* border-radius: 10%; */
+        }
+        .div2{
+            background-color: rgb(95, 100, 100);
+            width: 400px;
+            height: fit-content;
+            justify-self: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+            box-shadow: 0px 2px 3px 2px whitesmoke ;
+            border-radius: 10%;
+        }
+
+        .div2 input{
+            width: 80%;
+        }
+        .div2 button{
+            width: 70%;
+            cursor: pointer;
+
+        }
+        .div2 h1{
+            color: white;
+            font-size: 1rem;
+            margin-left: 5px;
+            margin: 10px;
+            padding: 10px;
+
+        }
+        legend{
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="div1">
+        <div class="div2">
+            <h1 id="header">Do you want to join the night club?... Fill in your details</h1>
+            <legend>
+                Name*
+            </legend>
+            <input type="text" name="" id="input1" placeholder="Full name">
+            <legend>Age*</legend>
+            <input type="number" name="" id="input2" placeholder="Age">
+            <legend> ID*</legend>
+            <input type="text" name="" id="input3" placeholder="Enter code">
+            
+        
+            <!-- <button id="btn1" onclick="submit()"> sum: </button> -->
+            <button id="bnt1" onclick="Submit()">sum</button>
+            <h3>Welcome..</h3>
+            <h4 id="sum"></h4>
+
+
+        </div>
+
+
+    </div>
+</body>
+</html>
+
+<script>
+    // // function text (){
+    //     let a =document.getElementById('input1').value = 15
+    //     console.log(a)
+
+    //     let b = document.getElementById('input2').value = 15
+    //     console.log(b)
+
+    //     let sum = a+b
+    //     document.getElementById('sum').innerHTML=sum
+
+    // // }
+    // function submit(){
+    //     let a = parseFloat(document.getElementById('input1').value)
+    //     let b  = parseFloat( document.getElementById('input2').value)  ;
+    //     let  c = a + b; 
+    //  document.getElementById('sum').innerHTML = c
+    //  let ans = 28
+    //  if(c === ans) {
+    //     alert('your answer is correct')
+    //  }else{
+    //     alert('your anser is wrong ')
+    //  }
+    // }
+
+function Submit(){
+    let a = document.getElementById('input1').value
+
+    let b = document.getElementById('input2').value
+
+    let c = document.getElementById('input3').value
+    // document.getElementById('sum').innerHTML = c;
+    
+    let code = "1qw";
+    let d = code ;   
+    let age = 18 ;
+    let t = age
+
+    if(d === '1qw' && t >= age) { 
+        document.getElementById('header').innerHTML = `Welcome  ${a} you are up to the standard`
+        console.log("you are not up to the age standard")
+    }else{
+        document.getElementById('header').innerHTML =' You are not  Welcome ' + a 
+        console.log("you are not  up to the age standard ")
+
+    }
+    // if(b < ans ){
+    //     document.getElementById('header').innerHTML = `sorry!! ${a} You are not up to the ALLOWED!!!`
+    //     console.log("you are not up to the age standard")
+    // }else{
+    //     document.getElementById('header').innerHTML =' You are Welcome ' + a 
+    //     console.log("you are up to the age standard ")
+
+    // }
+
+
+}
+
+
+
+</script>

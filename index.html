@@ -1,0 +1,114 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>let`s calculate</title>
+</head>
+<body>
+    <div class="calculator-container">
+
+        <div class="calculation-display-head">
+            <input type="text"  id="myDisplay"   readonly/>
+
+        </div>
+
+        <div class="calculator-body">
+
+            <div class="special-character">
+                <div class="keys" onclick="Click(this)" >%</div>
+                <div class="keys"onclick="Click(this)">^</div>
+                <div class="keys"onclick="Click(this)"><</div>
+                <div class="keys"onclick="Click(this)">></div>
+                <div class="keys"onclick="Click(this)">(</div>
+                <div class="keys"onclick="Click(this)">)</div>
+            </div>
+            
+    
+            <div class="other-keys">
+                <div class="keys"onclick="Click(this)">1</div>
+                <div class="keys"onclick="Click(this)">2</div>
+                <div class="keys"onclick="Click(this)">3</div>
+                <div class="keys"onclick="Click(this)">4</div>
+                <div class="keys"onclick="Click(this)">5</div>
+                <div class="keys"onclick="Click(this)">6</div>
+                <div class="keys"onclick="Click(this)">7</div>
+                <div class="keys"onclick="Click(this)">8</div>
+                <div class="keys"onclick="Click(this)">9</div>
+                <div class="keys"onclick="Click(this)">0</div>
+                <div class="keys"onclick="Click(this)">-</div>
+                <div class="ac"onclick="Clear(this)">AC</div>
+                <div class="keys"onclick="Click(this)">/</div>
+                <div class="keys"onclick="Click(this)">*</div>
+                <div class="keys"onclick="Click(this)">+</div>
+                <div class="equal-key"onclick="Calculate()"  id="equalto">=</div>
+            </div>
+
+
+
+
+
+
+
+        </div>
+
+      
+    </div>
+
+
+    <script>
+        function Click(div){
+            // let value = divElement.innertext;
+            // document.getElementById("myDisplay").value = value;
+
+
+            let input = document.getElementById("myDisplay");
+            input.value += div.textContent;   
+        }
+
+
+        function Calculate(){
+        let input = document.getElementById("myDisplay");
+         try{
+            input.value = eval(input.value);
+         } catch(e){
+            input.value = "ERROR"
+         }
+
+
+
+      function Clear(div){
+        document.getElementById("myDisplay").value = "0";
+
+      }
+
+
+        }
+        
+    </script>
+    <!-- <script>
+        $(document).ready(function(){
+            $(".keys").click(function(){
+            var mydisplay = document.getElementById("myDisplay")
+            var inputNumber = $(this).text()
+            mydisplay.append(inputNumber)
+            mydisplay.value += inputNumber
+         })
+
+         $("#equalto").click(function(){
+            var dispvalue = document.getElementById("myDisplay").value
+            calc = eval(dispvalue)
+            $("#myDisplay").val(calc);
+
+         })
+
+         $(".ac").click(function(){
+            var myDisplay = document.getElementById("myDisplay")
+            var dispValue = myDisplay.value;
+
+            myDisplay.value = dispValue.slice(0,-1)
+         })
+        })
+    </script> -->
+</body>
+</html>

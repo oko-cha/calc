@@ -1,0 +1,58 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .body{
+            width: 400px;
+            height: 100px;
+            background-color: bisque;
+            justify-self: center;
+            align-content: center;
+
+
+        }
+        .age-calc{
+            margin-top: 20px;
+            width: 400px;
+            height: 100px;
+            background-color: bisque;
+            justify-self: center;
+            align-content: center;
+
+
+        }
+    </style>
+</head>
+<body>
+    <div class="body">
+        <input type="number" name="" id="numInput" value="0" readonly>
+        <button type="submit" id="btn" onclick="Increase()">CLICK ME</button>
+    </div>
+    
+    <div class="age-calc">
+        <label for="">Enter your Birth year :</label>
+        <input type="number" name="" id="birthYear" placeholder="Birth Year...">
+        <button id="btn2" onclick="calcAge()">Birth Year</button>
+        <p id="ageResult"> Age is: </p>
+    </div>
+    
+    
+    <script>
+       function Increase(){
+         document.getElementById('numInput').value++;
+       }
+       function calcAge(){
+        let birthYear = document.getElementById("birthYear").value;
+        let thisYear = 2025;
+        let age = thisYear - birthYear;
+        document.getElementById('ageResult').textContent = age;
+
+       }
+    </script>
+
+
+
+</body>
+</html>

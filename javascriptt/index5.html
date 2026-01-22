@@ -1,0 +1,68 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+
+    <div class="traffik-container">
+
+        <div class="traffik-body">
+
+
+            <div class="traffik-face">
+
+                <div class="div1" id="div1">R</div>
+                <div class="div2" id="div2">Y</div>
+                <div class="div3" id="div3">G</div>
+            </div>
+            <div class="traffik-neck">
+                yh
+
+            </div>
+            <div class="traffik-footer">
+
+            </div>
+            <!-- <button type="submit" id="tb" onclick="Traffiklight()"> send</button> -->
+        </div>
+    </div>
+
+</body>
+
+</html>
+<script>
+    let currentLight = "red"
+
+    function Traffiklight() {
+        document.getElementById('div1').style.background = "grey";
+        document.getElementById('div2').style.background = "grey";
+        document.getElementById('div3').style.background = "grey";
+        console.log(Traffiklight)
+
+        if (currentLight === 'red') {
+            document.getElementById('div1').style.background = "yellow "
+            currentLight = "yellow"
+
+        } else if (currentLight === "yellow") {
+            document.getElementById('div2').style.background = "green"
+            currentLight = "green"
+
+        }else{
+            document.getElementById('div3').style.background = "red"
+            currentLight = 'red'
+        }
+    }
+
+
+    setInterval(() => {
+        Traffiklight()
+    }, 10000);
+
+   
+
+</script>

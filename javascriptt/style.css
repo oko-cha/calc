@@ -1,0 +1,72 @@
+.traffik-container{
+    /* background-color: rgb(249, 244, 238); */
+    width: 700px;
+    height: 700px;
+    justify-self: center;
+  
+
+    
+}
+.traffik-container .traffik-body{
+    /* background-color: rgb(242, 227, 227); */
+    width: 500px;
+    height: 600px;
+    justify-self: center;
+    position: relative;
+    margin-top: 100px;
+    
+
+}
+.traffik-footer{
+    background-color: black;
+    justify-self: center;
+    width: 100px;
+    border-radius: 40px;
+}
+.traffik-face{
+    background-color: black;
+    justify-self: center;
+    border-radius: 5px;
+    width: 80px;
+    height: 250px;
+    padding-top: 1px;
+
+
+}
+.traffik-neck{
+    justify-self:center;
+    background-color: rgb(40, 32, 32);
+    width: 30px;
+    height: 450px;
+    padding-top: 10px;
+
+
+}
+.traffik-body .div1{
+    background-color: red;
+    width: 70px;
+    height: 70px;
+    border-radius: 50px;
+    justify-self: center;
+    margin-bottom: 10px;
+    margin-top: 3px;
+
+}
+.traffik-container .div2{
+    background-color: yellow;
+    width: 70px;
+    height: 70px;
+    border-radius: 40px;
+    margin-bottom: 10px;
+    justify-self: center;
+
+}
+.traffik-container .div3{
+    background-color: green;
+    width: 70px;
+    height: 70px;
+    border-radius: 40px;
+    justify-self: center;
+    margin-bottom: 10px;
+
+}
